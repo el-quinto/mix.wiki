@@ -49,6 +49,7 @@ From the **re[mix]** folder, double-click on the file called `re[mix].amxd`. Be 
 Once it finishes loading, you'll see a track called `re:mix` in your Live set. The device will also open a new window, showing a representation of your Monome's grid and some settings. 
 
 ![](http://cl.ly/image/2K1b011X2K0z/Image%202015-05-17%20at%208.07.18%20PM.png)
+
 _A fresh Live set with the re:mix device_
 
 In the re:mix device, click the Settings gear. You should see the name of your Monome (`m10000232` in the screenshot below). Press the **night** button; your Monome should glow. If it doesn't, make sure your Monome is correctly connected to your computer.
@@ -66,6 +67,7 @@ From the **re[mix]** folder, drag `group 1.amxd` to the first new audio track, `
 Your Live set should look like this now:
 
 ![](http://cl.ly/image/1s1X25421800/Image%202015-05-17%20at%208.15.30%20PM.png)
+
 _A Live set with all six re:mix group devices added_
 
 ## Testing your setup so far
@@ -95,6 +97,7 @@ In Live, add a new MIDI track, and drag an instrument on to it. Consider increas
 Pressing keys on your MIDI keyboard should make noise now, and your Live set should now look like this:
 
 ![](http://cl.ly/image/0C053F0s022V/Image%202015-05-17%20at%208.37.04%20PM.png)
+
 _A Live set with re:mix, its groups, and a MIDI track_
 
 # Recording from your MIDI device to re:mix's buffers
@@ -104,6 +107,7 @@ _A Live set with re:mix, its groups, and a MIDI track_
 From the **re[mix]** folder, drag `input.amxd` to your Live set's MIDI track. Your MIDI track should now look like this:
 
 ![](http://cl.ly/image/1j2n0x3N3M2N/Image%202015-05-18%20at%2012.19.34%20AM.png)
+
 _A MIDI track with the re:mix input device applied_
 
 ## Starting the recording
@@ -122,5 +126,6 @@ You can record additional samples in to other buffers by using the **<<** and **
 
 You can assign buffers a different group, from 1 to 6. Buffers on different groups can be played simultaneously; buffers on the same groups will "interrupt" each other. 
 
-!()[http://cl.ly/image/1C0400143r3H/Image%202015-05-18%20at%2012.29.28%20AM.png]
+![](http://cl.ly/image/1C0400143r3H/Image%202015-05-18%20at%2012.29.28%20AM.png)
+
 _Re:mix showing buffers 2 and 3 having their own groups; these can be started and stopped independently of all of the other buffers._
