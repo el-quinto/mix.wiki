@@ -129,3 +129,7 @@ You can assign buffers a different group, from 1 to 6. Buffers on different grou
 ![](http://cl.ly/image/1C0400143r3H/Image%202015-05-18%20at%2012.29.28%20AM.png)
 
 _Re:mix showing buffers 2 and 3 having their own groups; these can be started and stopped independently of all of the other buffers._
+
+## Going further
+
+For shortcuts, button modifiers, and other important stuff, check the app's Readme file. It's in your **re[mix]** folder as `readme.txt`, and can also be viewed on this repository [here](https://github.com/el-quinto/mix/tree/master/re%5Bmix%5D) (scroll down). 
