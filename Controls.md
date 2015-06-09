@@ -36,7 +36,7 @@ Mods 3+4 (previous+next preset) = Record Go
 (press both mod1/2 buttons or either mod3/4 to exit pages)
 ——————————————————————————
 
-**64 top row controls: **
+**64 top row controls:**
 
 1-4	stop playback for groups 1-4
 5-6	pattern recorders
