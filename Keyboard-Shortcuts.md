@@ -12,6 +12,18 @@ reverse.............................<
 group 1-6...........................keys 1-6  
 delete sample.......................delete  
 
+Waveform shortcuts
+
+adjust start/end point............shift drag  
+zoom..............................cmd drag  
+move selection....................ctrl drag  
+snap to grid markers..............option drag  
+double click waveform to select all  
+
+misc.  
+option click a number left of a row to paste the currently selected row's settings  
+option click a row's speed setting to set speed at 1.0
+
 **stealth mode (caps-lock enabled)**
 
 -click the grid to trigger samples with the mouse.  
