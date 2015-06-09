@@ -1,1 +1,1 @@
-Welcome to the re:mix wiki!
+Welcome to the re:mix wiki! Feel free to contribute.
