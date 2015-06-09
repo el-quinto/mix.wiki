@@ -1,12 +1,12 @@
 **128/256 top row controls:**
 
-1-6	stop playback for groups 1-6
-7-8	modifier 1 and 2 (previous/next input when pressed quickly)
-9-12	start/stop+erase pattern record
-13	previous preset (mod 3 when held)
-14	next preset (mod 4 when held)
-15	macros toggle (can be momentary when held) (pattern recordable)
-16	sends toggle (can be momentary when held)
+* 1-6	stop playback for groups 1-6
+* 7-8	modifier 1 and 2 (previous/next input when pressed quickly)
+* 9-12	start/stop+erase pattern record
+* 13	previous preset (mod 3 when held)
+* 14	next preset (mod 4 when held)
+* 15	macros toggle (can be momentary when held) (pattern recordable)
+* 16	sends toggle (can be momentary when held)
 
 Mods
 
