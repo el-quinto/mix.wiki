@@ -1,4 +1,5 @@
 **128/256 top row controls:**
+
 1-6	stop playback for groups 1-6
 7-8	modifier 1 and 2 (previous/next input when pressed quickly)
 9-12	start/stop+erase pattern record
@@ -36,6 +37,7 @@ Mods 3+4 (previous+next preset) = Record Go
 ——————————————————————————
 
 **64 top row controls: **
+
 1-4	stop playback for groups 1-4
 5-6	pattern recorders
 7-8	modifier 1 and 2
