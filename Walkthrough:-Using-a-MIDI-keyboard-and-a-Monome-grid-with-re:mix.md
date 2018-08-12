@@ -1,8 +1,8 @@
-Did you buy a monome with dreams of producing strange piano music after watching [this video](https://vimeo.com/295006) and now have no idea what to do? This is the walkthrough for you.
+Did you buy a monome grid with dreams of producing strange piano music after watching [this video](https://vimeo.com/295006) and now have no idea what to do? This is the walkthrough for you.
 
 ## Requirements for this walkthrough
 
- - A Monome
+ - A Monome grid
  - A MIDI keyboard
  - Ableton Live Suite 9
  - Max 6 runtime
@@ -10,9 +10,9 @@ Did you buy a monome with dreams of producing strange piano music after watching
 
 # Initial setup
 
-## Get your Monome connected and working
+## Get your grid connected and working
 
-Make sure you've seen your Monome work - [follow these instructions](http://monome.org/docs/begin) and play with monome_sum. 
+Make sure you've seen your grid work - [follow these instructions](http://monome.org/docs/begin) and play with monome_sum. 
 
 ## Get your MIDI keyboard working
 
@@ -46,17 +46,17 @@ Make sure Ableton Live is running, and start a new set.
 
 From the **re[mix]** folder, double-click on the file called `re[mix].amxd`. Be patient; Live takes a few minutes to load the device. 
 
-Once it finishes loading, you'll see a track called `re:mix` in your Live set. The device will also open a new window, showing a representation of your Monome's grid and some settings. 
+Once it finishes loading, you'll see a track called `re:mix` in your Live set. The device will also open a new window, showing a representation of your grid and some settings. 
 
 ![](http://cl.ly/image/2K1b011X2K0z/Image%202015-05-17%20at%208.07.18%20PM.png)
 
 _A fresh Live set with the re:mix device_
 
-In the re:mix device, click the Settings gear. You should see the name of your Monome (`m10000232` in the screenshot below). Press the **night** button; your Monome should glow. If it doesn't, make sure your Monome is correctly connected to your computer.
+In the re:mix device, click the Settings gear. You should see the name of your grid (`m10000232` in the screenshot below). Press the **night** button; your grid should glow. If it doesn't, make sure your grid is correctly connected to your computer.
 
 ![](http://cl.ly/image/0M2w1u2y143J/Image%202015-05-17%20at%208.13.34%20PM.png)
 
-_re:mix's setup screen, showing a connected Monome_
+_re:mix's setup screen, showing a connected grid_
 
 ## Adding groups
 
@@ -80,7 +80,7 @@ Drag a sample from your file explorer in to the re:mix window, on to each of you
 
 In Live, press the **Play** button. 
 
-On your Monome, press a button from the second, third, etc. rows. The samples you've assigned to each row should trigger in turn.
+On your grid, press a button from the second, third, etc. rows. The samples you've assigned to each row should trigger in turn.
 
 # Setting up your MIDI keyboard
 
@@ -118,7 +118,7 @@ Set the **pre-roll** value to 16n.
 
 As soon as you press the **go** button, the re:mix device will start recording your MIDI track to the buffer number shown next to the **go** button. As you do this, you should be able to hear your MIDI instrument, and see re:mix draw the waveform for your MIDI instrument's output. 
 
-If it worked, pressing the row on your Monome that represents the buffer number will trigger the sample you just recorded. (Note that buffer 1 is row 2 on your Monome, buffer 2 is row 3, and so on, to leave room for the buttons on your Monome that re:mix reserves for control keys.)
+If it worked, pressing the row on your grid that represents the buffer number will trigger the sample you just recorded. (Note that buffer 1 is row 2 on your grid, buffer 2 is row 3, and so on, to leave room for the buttons on your grid that re:mix reserves for control keys.)
 
 You can record additional samples in to other buffers by using the **<<** and **>>** keys to increment or decrement the buffer number. 
 
